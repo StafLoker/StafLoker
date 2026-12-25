@@ -18,13 +18,6 @@
       alt="GitHub Stats"
     />
   </a>
-  <br />
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img
-      src="https://github-readme-stats-mocha-rho.vercel.app/api/top-langs/?username=StafLoker&theme=transparent&hide=jupyter%20notebook"
-      alt="Top Languages"
-    />
-  </a>
 </div>
 
 <h2 align="center">📦 My Repos</h2>
