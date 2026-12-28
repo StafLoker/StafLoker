@@ -92,3 +92,22 @@
     </a>
   </div>
 </details>
+
+<details>
+  <summary>Agents</summary>
+  <br />
+  <div align="left">
+    <a href="https://github.com/StafLoker/old-man">
+      <img
+        src="https://github-readme-stats-mocha-rho.vercel.app/api/pin/?username=StafLoker&repo=old-man&theme=transparent"
+        alt="old-man"
+      />
+    </a>
+    <a href="https://github.com/StafLoker/claude-code-usage-bar">
+      <img
+        src="https://github-readme-stats-mocha-rho.vercel.app/api/pin/?username=StafLoker&repo=claude-code-usage-bar&theme=transparent"
+        alt="claude-code-usage-bar"
+      />
+    </a>
+  </div>
+</details>
