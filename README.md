@@ -51,6 +51,13 @@
         alt="docusaurus-plugin-image-zoom"
       />
     </a>
+    <br />
+    <a href="https://github.com/StafLoker/docusaurus-plugin-pdf-export">
+      <img
+        src="https://github-readme-stats-mocha-rho.vercel.app/api/pin/?username=StafLoker&repo=docusaurus-plugin-pdf-export&theme=transparent"
+        alt="docusaurus-plugin-pdf-export"
+      />
+    </a>
   </div>
 </details>
 
